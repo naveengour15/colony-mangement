@@ -1,0 +1,80 @@
+[
+  {
+    "tenant_id": "689488be-0795-440c-ae54-79ca877e388e",
+    "name": "President",
+    "color": "#B8863E",
+    "permissions": [
+      "View residents",
+      "Manage residents",
+      "Manage bills",
+      "Manage complaints",
+      "Post notices",
+      "Manage events",
+      "View reports",
+      "Manage roles"
+    ],
+    "id": "b9af6fb4-96f2-413b-b797-5ad88870cd86",
+    "createdAt": "2026-12-09T05:30:34.773Z",
+    "updatedAt": "2026-12-09T05:30:34.773Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "689488be-0795-440c-ae54-79ca877e388e",
+    "name": "Committee Member",
+    "color": "#1F4D42",
+    "permissions": [
+      "View residents",
+      "Manage complaints",
+      "Post notices",
+      "Manage events",
+      "View reports"
+    ],
+    "id": "8dfb0cbd-26e7-4e50-b073-b9fd325cf61c",
+    "createdAt": "2026-12-09T05:30:34.775Z",
+    "updatedAt": "2026-12-09T05:30:34.775Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "689488be-0795-440c-ae54-79ca877e388e",
+    "name": "Resident",
+    "color": "#5B6472",
+    "permissions": [
+      "View residents"
+    ],
+    "id": "df14bf9a-e1d9-4618-98b4-6d1d4177631c",
+    "createdAt": "2026-12-09T05:30:34.777Z",
+    "updatedAt": "2026-12-09T05:30:34.777Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "689488be-0795-440c-ae54-79ca877e388e",
+    "name": "Security",
+    "color": "#B8483A",
+    "permissions": [
+      "View residents"
+    ],
+    "id": "5246a0fc-64eb-4ca9-9f9d-c1d1df9129fd",
+    "createdAt": "2026-12-09T05:30:34.779Z",
+    "updatedAt": "2026-12-09T05:30:34.779Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "0fcaeccd-485a-43dc-bb50-192a76ef34b4",
+    "name": "President",
+    "color": "#B8863E",
+    "permissions": [
+      "View residents",
+      "Manage residents",
+      "Manage bills",
+      "Manage complaints",
+      "Post notices",
+      "Manage events",
+      "View reports",
+      "Manage roles"
+    ],
+    "id": "28344722-e835-4a7e-a5ad-913cd3c8f508",
+    "createdAt": "2026-12-09T06:04:03.066Z",
+    "updatedAt": "2026-12-09T06:04:03.066Z",
+    "deletedAt": null
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "tenant_id": "689488be-0795-440c-ae54-79ca877e388e",
+    "name": "users",
+    "status": "active",
+    "id": "bc7f51b4-9630-4e02-9740-8e6ff826a445",
+    "createdAt": "2026-12-09T05:30:34.736Z",
+    "updatedAt": "2026-12-09T05:30:34.736Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "689488be-0795-440c-ae54-79ca877e388e",
+    "name": "maintenance-bills",
+    "status": "active",
+    "id": "61e39de0-1b9b-4b78-9886-db716188971b",
+    "createdAt": "2026-12-09T05:30:34.740Z",
+    "updatedAt": "2026-12-09T05:30:34.740Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "689488be-0795-440c-ae54-79ca877e388e",
+    "name": "expenses",
+    "status": "active",
+    "id": "0332e265-3218-4e53-9bf7-5ee682715462",
+    "createdAt": "2026-12-09T05:30:34.743Z",
+    "updatedAt": "2026-12-09T05:30:34.743Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "689488be-0795-440c-ae54-79ca877e388e",
+    "name": "complaints",
+    "status": "active",
+    "id": "66dfb23a-75e9-425b-98b6-96a959fe0d45",
+    "createdAt": "2026-12-09T05:30:34.745Z",
+    "updatedAt": "2026-12-09T05:30:34.745Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "689488be-0795-440c-ae54-79ca877e388e",
+    "name": "visitors",
+    "status": "inactive",
+    "id": "a0fb1d8f-4a58-4e83-850a-a9f8972e9644",
+    "createdAt": "2026-12-09T05:30:34.747Z",
+    "updatedAt": "2026-12-09T06:27:31.693Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "689488be-0795-440c-ae54-79ca877e388e",
+    "name": "notices",
+    "status": "active",
+    "id": "2672d0c3-373f-4d86-b281-c2e71802f15b",
+    "createdAt": "2026-12-09T05:30:34.749Z",
+    "updatedAt": "2026-12-09T05:30:34.749Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "689488be-0795-440c-ae54-79ca877e388e",
+    "name": "events",
+    "status": "active",
+    "id": "58eb6d6d-1968-4cbd-9c66-3b2a22a84d63",
+    "createdAt": "2026-12-09T05:30:34.751Z",
+    "updatedAt": "2026-12-09T05:30:34.751Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "689488be-0795-440c-ae54-79ca877e388e",
+    "name": "event-organisers",
+    "status": "active",
+    "id": "74cd8cea-804e-42e3-b129-04b6d6573083",
+    "createdAt": "2026-12-09T05:30:34.753Z",
+    "updatedAt": "2026-12-09T05:30:34.753Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "689488be-0795-440c-ae54-79ca877e388e",
+    "name": "event-rsvps",
+    "status": "active",
+    "id": "f4ffbb58-7f1d-4512-80d7-6c5801e500f3",
+    "createdAt": "2026-12-09T05:30:34.756Z",
+    "updatedAt": "2026-12-09T05:30:34.756Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "689488be-0795-440c-ae54-79ca877e388e",
+    "name": "event-payments",
+    "status": "active",
+    "id": "14c0b91d-4e48-4d72-9342-e97b5e6aaa01",
+    "createdAt": "2026-12-09T05:30:34.758Z",
+    "updatedAt": "2026-12-09T05:30:34.758Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "689488be-0795-440c-ae54-79ca877e388e",
+    "name": "parking-slots",
+    "status": "inactive",
+    "id": "d2e547fc-2f2f-4675-a8bf-0e08690de4e3",
+    "createdAt": "2026-12-09T05:30:34.760Z",
+    "updatedAt": "2026-12-09T06:27:35.989Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "689488be-0795-440c-ae54-79ca877e388e",
+    "name": "service-providers",
+    "status": "inactive",
+    "id": "9a1eb3ac-1d0a-42f1-b601-5681ccf47753",
+    "createdAt": "2026-12-09T05:30:34.761Z",
+    "updatedAt": "2026-12-09T06:27:37.585Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "689488be-0795-440c-ae54-79ca877e388e",
+    "name": "community-posts",
+    "status": "inactive",
+    "id": "49dc580d-2aaf-438c-adf3-bda161e16861",
+    "createdAt": "2026-12-09T05:30:34.763Z",
+    "updatedAt": "2026-12-09T06:27:38.941Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "689488be-0795-440c-ae54-79ca877e388e",
+    "name": "healthcare-contacts",
+    "status": "inactive",
+    "id": "3e7e094b-104d-4b62-991e-3f7ea212947f",
+    "createdAt": "2026-12-09T05:30:34.765Z",
+    "updatedAt": "2026-12-09T06:27:39.941Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "689488be-0795-440c-ae54-79ca877e388e",
+    "name": "job-posts",
+    "status": "inactive",
+    "id": "b215fc39-6df1-4f10-9bd3-a1adfa212ec7",
+    "createdAt": "2026-12-09T05:30:34.767Z",
+    "updatedAt": "2026-12-09T06:27:40.949Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "689488be-0795-440c-ae54-79ca877e388e",
+    "name": "smart-city",
+    "status": "inactive",
+    "id": "28bfcd34-951d-4ec7-8c14-6f0e405ad013",
+    "createdAt": "2026-12-09T05:30:34.769Z",
+    "updatedAt": "2026-12-09T06:27:42.933Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "689488be-0795-440c-ae54-79ca877e388e",
+    "name": "roles",
+    "status": "active",
+    "id": "167c4e34-cf69-44be-b7ed-d1b5e9bee922",
+    "createdAt": "2026-12-09T05:30:34.771Z",
+    "updatedAt": "2026-12-09T05:30:34.771Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "0fcaeccd-485a-43dc-bb50-192a76ef34b4",
+    "name": "users",
+    "status": "active",
+    "id": "4947a9d7-8964-4c71-8379-faf305a7dd07",
+    "createdAt": "2026-12-09T06:04:03.031Z",
+    "updatedAt": "2026-12-09T06:04:03.031Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "0fcaeccd-485a-43dc-bb50-192a76ef34b4",
+    "name": "maintenance-bills",
+    "status": "active",
+    "id": "5fdb6f9b-e94c-44b4-90d2-02956a4e081f",
+    "createdAt": "2026-12-09T06:04:03.033Z",
+    "updatedAt": "2026-12-09T06:04:03.033Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "0fcaeccd-485a-43dc-bb50-192a76ef34b4",
+    "name": "expenses",
+    "status": "active",
+    "id": "cb0d1e6c-cefc-4098-ae3e-181c31edb94c",
+    "createdAt": "2026-12-09T06:04:03.036Z",
+    "updatedAt": "2026-12-09T06:04:03.036Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "0fcaeccd-485a-43dc-bb50-192a76ef34b4",
+    "name": "complaints",
+    "status": "active",
+    "id": "862e5b1e-973c-4d0c-a4b4-b565e2a5f0f2",
+    "createdAt": "2026-12-09T06:04:03.038Z",
+    "updatedAt": "2026-12-09T06:04:03.038Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "0fcaeccd-485a-43dc-bb50-192a76ef34b4",
+    "name": "visitors",
+    "status": "inactive",
+    "id": "076599fd-783d-4e41-b03c-4b837f8e52be",
+    "createdAt": "2026-12-09T06:04:03.040Z",
+    "updatedAt": "2026-12-09T06:26:09.368Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "0fcaeccd-485a-43dc-bb50-192a76ef34b4",
+    "name": "notices",
+    "status": "active",
+    "id": "690070cd-62d5-44b2-a4bf-d6191ff1888b",
+    "createdAt": "2026-12-09T06:04:03.043Z",
+    "updatedAt": "2026-12-09T06:04:03.043Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "0fcaeccd-485a-43dc-bb50-192a76ef34b4",
+    "name": "events",
+    "status": "active",
+    "id": "450592da-e89a-4513-a04d-3e228840bb86",
+    "createdAt": "2026-12-09T06:04:03.045Z",
+    "updatedAt": "2026-12-09T06:04:03.045Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "0fcaeccd-485a-43dc-bb50-192a76ef34b4",
+    "name": "event-organisers",
+    "status": "active",
+    "id": "50143547-7c42-4586-834f-65539d664173",
+    "createdAt": "2026-12-09T06:04:03.048Z",
+    "updatedAt": "2026-12-09T06:04:03.048Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "0fcaeccd-485a-43dc-bb50-192a76ef34b4",
+    "name": "event-rsvps",
+    "status": "active",
+    "id": "46c34b58-71f1-49ee-9170-8bccac13e487",
+    "createdAt": "2026-12-09T06:04:03.050Z",
+    "updatedAt": "2026-12-09T06:04:03.050Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "0fcaeccd-485a-43dc-bb50-192a76ef34b4",
+    "name": "event-payments",
+    "status": "active",
+    "id": "04a9ae03-97e7-4d56-8642-2ec1e3ee633b",
+    "createdAt": "2026-12-09T06:04:03.052Z",
+    "updatedAt": "2026-12-09T06:04:03.052Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "0fcaeccd-485a-43dc-bb50-192a76ef34b4",
+    "name": "parking-slots",
+    "status": "inactive",
+    "id": "bf3493ba-3783-4405-a0fa-57518878a763",
+    "createdAt": "2026-12-09T06:04:03.054Z",
+    "updatedAt": "2026-12-09T06:26:18.499Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "0fcaeccd-485a-43dc-bb50-192a76ef34b4",
+    "name": "service-providers",
+    "status": "inactive",
+    "id": "f0568794-0971-4178-84e2-6bbc860fb083",
+    "createdAt": "2026-12-09T06:04:03.056Z",
+    "updatedAt": "2026-12-09T06:26:23.869Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "0fcaeccd-485a-43dc-bb50-192a76ef34b4",
+    "name": "community-posts",
+    "status": "inactive",
+    "id": "e8ae4d1d-9ec0-47b6-bd56-d9ffda678775",
+    "createdAt": "2026-12-09T06:04:03.058Z",
+    "updatedAt": "2026-12-09T06:26:25.069Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "0fcaeccd-485a-43dc-bb50-192a76ef34b4",
+    "name": "healthcare-contacts",
+    "status": "inactive",
+    "id": "51b4dc34-8925-46ef-ac06-cf67a9c51092",
+    "createdAt": "2026-12-09T06:04:03.060Z",
+    "updatedAt": "2026-12-09T06:26:28.317Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "0fcaeccd-485a-43dc-bb50-192a76ef34b4",
+    "name": "job-posts",
+    "status": "inactive",
+    "id": "f2bc5b41-4ecd-4b88-a927-a7dcb98e9cb0",
+    "createdAt": "2026-12-09T06:04:03.061Z",
+    "updatedAt": "2026-12-09T06:26:30.299Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "0fcaeccd-485a-43dc-bb50-192a76ef34b4",
+    "name": "smart-city",
+    "status": "inactive",
+    "id": "82d95a98-cf62-4659-b909-54dacba9282a",
+    "createdAt": "2026-12-09T06:04:03.063Z",
+    "updatedAt": "2026-12-09T06:26:31.477Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "0fcaeccd-485a-43dc-bb50-192a76ef34b4",
+    "name": "roles",
+    "status": "active",
+    "id": "2c435b51-4d8c-4500-9b47-b43c57b9a67a",
+    "createdAt": "2026-12-09T06:04:03.065Z",
+    "updatedAt": "2026-12-09T06:04:03.065Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "689488be-0795-440c-ae54-79ca877e388e",
+    "name": "reports",
+    "status": "active",
+    "id": "b96569c0-2d87-462d-bde4-d5817c3395cf",
+    "createdAt": "2026-12-09T06:30:11.397Z",
+    "updatedAt": "2026-12-09T06:30:11.397Z",
+    "deletedAt": null
+  }
+]

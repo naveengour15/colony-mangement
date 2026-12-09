@@ -1,0 +1,62 @@
+[
+  {
+    "tenant_id": "689488be-0795-440c-ae54-79ca877e388e",
+    "label": "Water Supply",
+    "status": "Normal — next refill 6 AM tomorrow",
+    "is_active": true,
+    "sort_order": 1,
+    "updated_by": null,
+    "id": "8b8a75e6-ddf7-41e6-805d-1f549b57d379",
+    "createdAt": "2026-12-09T05:30:34.922Z",
+    "updatedAt": "2026-12-09T05:30:34.922Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "689488be-0795-440c-ae54-79ca877e388e",
+    "label": "Power Backup",
+    "status": "Generator fuel at 82%",
+    "is_active": true,
+    "sort_order": 2,
+    "updated_by": null,
+    "id": "0c3653c2-cff8-4bcc-89e0-411e29d59f7b",
+    "createdAt": "2026-12-09T05:30:34.924Z",
+    "updatedAt": "2026-12-09T05:30:34.924Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "689488be-0795-440c-ae54-79ca877e388e",
+    "label": "Street Lighting",
+    "status": "All zones operational",
+    "is_active": true,
+    "sort_order": 3,
+    "updated_by": null,
+    "id": "ea26dd41-8990-4fa0-bec4-7b8077655d8d",
+    "createdAt": "2026-12-09T05:30:34.926Z",
+    "updatedAt": "2026-12-09T05:30:34.926Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "689488be-0795-440c-ae54-79ca877e388e",
+    "label": "Waste Collection",
+    "status": "Scheduled — 7:30 AM daily",
+    "is_active": true,
+    "sort_order": 4,
+    "updated_by": null,
+    "id": "8f7ef7a3-e13e-4efb-83f7-16ad4541c730",
+    "createdAt": "2026-12-09T05:30:34.927Z",
+    "updatedAt": "2026-12-09T05:30:34.927Z",
+    "deletedAt": null
+  },
+  {
+    "tenant_id": "689488be-0795-440c-ae54-79ca877e388e",
+    "label": "CCTV Network",
+    "status": "48 / 48 cameras online",
+    "is_active": true,
+    "sort_order": 5,
+    "updated_by": null,
+    "id": "e4571cdf-b84c-4618-9bd7-9baf0ea02f71",
+    "createdAt": "2026-12-09T05:30:34.928Z",
+    "updatedAt": "2026-12-09T05:30:34.928Z",
+    "deletedAt": null
+  }
+]

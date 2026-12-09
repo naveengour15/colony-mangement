@@ -1,0 +1,18 @@
+[
+  {
+    "tenant_id": "689488be-0795-440c-ae54-79ca877e388e",
+    "title": "New Year Celebration",
+    "description": "This year we celebrate New Year 2027, So hope we include all of radhakunj residents and enjoy this night",
+    "location": "Shingapore Radhakunj Community Park",
+    "event_date": "2026-12-31",
+    "amount_type": "fixed",
+    "amount": 100,
+    "qr_path": null,
+    "banner_path": "event-banners/fd3262c6-753d-4394-8d67-d5de9feffa2b.png",
+    "created_by": "48d83d7b-73b6-478a-a536-81d3c4cdc3a7",
+    "id": "6a1a0e20-4f1d-4d36-b6c8-4f7409a495e1",
+    "createdAt": "2026-12-09T06:48:21.803Z",
+    "updatedAt": "2026-12-09T06:48:21.803Z",
+    "deletedAt": null
+  }
+]

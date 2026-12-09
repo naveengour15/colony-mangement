@@ -1,0 +1,14 @@
+[
+  {
+    "tenant_id": null,
+    "name": "Superadmin",
+    "mobile": "9999999999",
+    "email": "naveengour15@gmail.com",
+    "password": "$2a$10$CVxaokMhuqQtPqAg6wAERul4FBSnQ6LfbbZTc8U3NtM4tGKNPkV9u",
+    "is_active": true,
+    "id": "04f53779-09ed-40c9-b0c1-17e2b04f322c",
+    "createdAt": "2026-12-09T05:30:34.657Z",
+    "updatedAt": "2026-12-09T05:30:34.657Z",
+    "deletedAt": null
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "tenant_id": "689488be-0795-440c-ae54-79ca877e388e",
+    "user_id": "48d83d7b-73b6-478a-a536-81d3c4cdc3a7",
+    "category": "plumbing",
+    "title": "Water Chember issue",
+    "description": "mere ghar ke pass ka chember chook hai",
+    "status": "pending",
+    "assigned_to": null,
+    "image_path": null,
+    "admin_remark": null,
+    "rating": null,
+    "rating_remark": null,
+    "id": "794bec54-243f-4c6c-b279-72f3f305879b",
+    "createdAt": "2026-12-09T06:25:06.029Z",
+    "updatedAt": "2026-12-09T06:25:06.029Z",
+    "deletedAt": null
+  }
+]
